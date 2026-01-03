@@ -1,0 +1,349 @@
+* {
+  margin: 0px;
+}
+.nav-bar {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  font-family: sans-serif;
+  background-color: #0d1117;
+}
+.nav-sec1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.nav-sec2 {
+  display: flex;
+  width: 400px;
+  justify-content: space-around;
+  align-items: center;
+}
+.nav-sec1 img {
+  height: 60px;
+  background-color: #0d1117;
+}
+.main-logo {
+  height: 50px;
+}
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+}
+.nav-bar a:hover {
+  text-decoration: underline;
+}
+.banner {
+  font-family: sans-serif;
+  height: 427px;
+  background-color: #0d1117;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.banner div {
+  width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+  height: 420px;
+}
+.banner h1 {
+  color: rgb(245, 241, 241);
+  font-weight: 800;
+  font-size: 64px;
+  width: 680px;
+  text-align: left;
+}
+.banner p {
+  color: #cdd0d4;
+  font-size: 25px;
+  font-weight: 400;
+  text-align: left;
+
+  width: 492px;
+}
+.banner button {
+  padding: 20px;
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  width: 250px;
+  height: 60px;
+  border-radius: 10px;
+}
+.banner a {
+  color: white;
+  text-decoration: none;
+}
+.banner button:hover {
+  box-shadow: 0px 100px 120px 5px rgb(196, 174, 194);
+}
+.cmd-portion {
+  height: 750px;
+  background-color: #0d1117;
+  display: flex;
+  justify-content:space-around;
+  padding-top: 86px;
+  padding-bottom: 28px; 
+  align-items: center;
+  flex-direction: column;
+  background-image: url(./light-glow\ .svg);
+}
+.cmd-portion p{
+ color: white;
+ font-family: monospace;
+ font-size: 23px;
+} 
+.character{
+color: #2077db;
+}
+.terminal {
+  height: 500px;
+  width: 1000px;
+  background-color: black;
+  border-radius: 5px;
+}
+.cmd-portion a {
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+.circle {
+  display: flex;
+  justify-content: space-around;
+  width: 100px;
+  align-items: center;
+  position: relative;
+  top: 3px;
+  left: 3px;
+}
+.rectangle {
+  display: flex;
+  justify-content: space-around;
+  width: 50px;
+  align-items: center;
+  position: relative;
+  top: 8px;
+  right: 7px;
+}
+.terminal-nav {
+  display: flex;
+  justify-content: space-between;
+}
+.terminal p{
+  margin-top: 12px;
+ font-family: monospace;
+ color: white;
+ font-size: 16px;
+ position: relative;
+ left:30px
+}
+.terminal h4{
+  margin-top: 20px;
+  margin-bottom: 20px;
+ font-family: monospace;
+ color:white;
+ font-size: 18px;
+ position: relative;
+ left:30px;
+}
+.green{
+  color: green;
+}
+.grey{
+  color: #67949E;
+}
+
+.circle div {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #1b1e22;
+}
+.rectangle div {
+  border: 2px solid white;
+  border-radius: 3px;
+  height: 22px;
+  width: 5px;
+}
+.goodbye {
+  height: 389px;
+  background-color: white;
+  font-family: sans-serif;
+}
+.goodbye h1 {
+  font-size: 64px;
+  font-weight: 800;
+  width: 1012px;
+  position: relative;
+  left: 40px;
+}
+.good div a {
+  text-decoration: none;
+  color: #2077db;
+  font-size: 11px;
+}
+.good {
+  display: flex;
+  padding-top: 30px;
+  padding-left: 50px;
+  padding-right: 50px;
+  justify-content: center;
+}
+.good div {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  line-height: 27px;
+}
+.good div P {
+  color: #6e8299;
+}
+.square {
+  font-family: sans-serif;
+  background-image: url(./square-pattern.png);
+  background-size:cover;
+  height: 460px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.square div {
+  background-color: white;
+  width: 616px;
+  height: 276px;
+  border-radius: 5px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* align-items: left; */
+  /* text-align: left; */
+  line-height: 60px;
+}
+.square div h2 {
+  position: relative;
+  left: 30px;
+  font-size: 32px;
+  font-weight: 800;
+}
+.square div p {
+  position: relative;
+  left: 30px;
+  color: #6e8299;
+  font-size: 16px;
+}
+.square div button {
+  position: relative;
+  left: 30px;
+  background-color: #24272b;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 13px;
+  border-radius: 5px;
+  width: 242px;
+ 
+}
+.square div button:hover{
+   box-shadow: 0 -50px 90px rgb(250, 244, 244) , 0 10px 10px white;
+}
+.square div a {
+  position: relative;
+  left: 30px;
+  text-decoration: none;
+  color: #2077db;
+  font-size: 11px;
+}
+.links {
+  display: flex;
+  height: 346px;
+  justify-content: space-between;
+  padding-top: 27px;
+}
+.linkss {
+  display: flex;
+  justify-content: space-around;
+  width: 869px;
+  position: relative;
+  right: 66px;
+}
+.linkss div {
+  display: flex;
+  flex-direction: column;
+  width: 147px;
+  line-height: 35px;
+}
+.links div a {
+  font-family: monospace;
+  color: #0d1117;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 35px;
+}
+.main {
+  display: flex;
+  width: 244px;
+  justify-content: center;
+}
+.linkss div h4 {
+  font-family: sans-serif;
+  font-size: 22px;
+}
+.linkss div a {
+  text-decoration: none;
+  color: #8b8787;
+  font-size: 13px;
+  font-family: monospace;
+}
+.linkss div a:hover {
+  text-decoration: underline;
+}
+footer{
+  background-color: #F6F8FA;
+  height: 69px;
+  font-family: sans-serif;
+}
+.last-links{
+  display: flex;
+  width:262px;
+  justify-content: space-between;
+  padding-left: 62px;
+  align-items: center;
+  height: 69px;
+}
+.last-links a{
+ color:#8b8787 ;
+ font-size: 13px;
+ text-decoration: none;
+}
+.last-links a:hover{
+  text-decoration: underline;
+}
+.last-links p{
+  color:#8b8787 ;
+ font-size: 13px;
+}
+footer{
+  display: flex;
+  justify-content:space-between ;
+}
+
+
+.icons{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ width:229px;
+ padding-right: 62px;
+ 
+}
+.icons  img {
+   height: 30px;
+   width:30px ;
+}
